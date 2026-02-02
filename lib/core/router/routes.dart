@@ -1,3 +1,4 @@
 class Routes {
-  static const String appScreen = '/appScreen';
+  static const String loginScreen = '/loginScreen';
+  static const String homeScreen = '/homeScreen';
 }

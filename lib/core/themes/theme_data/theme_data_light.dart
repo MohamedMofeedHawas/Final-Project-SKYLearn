@@ -26,7 +26,7 @@ ThemeData getLightTheme({required final BuildContext context}) {
         disabledBackgroundColor: AppColors.grey100,
         disabledForegroundColor: AppColors.grey0,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
-        textStyle: AppTextStyles.font32Bold,
+        textStyle: AppTextStyles.adminDashboardFont,
       ),
     ),
 
@@ -50,7 +50,7 @@ ThemeData getLightTheme({required final BuildContext context}) {
         return AppColors.grey0;
       }),
       filled: true,
-      hintStyle: AppTextStyles.font16Regular.copyWith(color: AppColors.grey400),
+      hintStyle: AppTextStyles.appBarFont.copyWith(color: AppColors.grey400),
     ),
   );
 }

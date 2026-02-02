@@ -77,36 +77,54 @@ flutter:
 
   # Fonts (example template, uncomment and edit if needed)
   fonts:
-    - family: Manrope
+    - family: Almarai
       fonts:
-        - asset: assets/fonts/manrope/Manrope-ExtraBold.ttf
+        - asset: assets/fonts/almarai/Almarai-ExtraBold.ttf
           weight: 800
-        - asset: assets/fonts/manrope/Manrope-Bold.ttf
+        - asset: assets/fonts/almarai/Almarai-Bold.ttf
           weight: 700
-        - asset: assets/fonts/manrope/Manrope-SemiBold.ttf
+        - asset: assets/fonts/almarai/Almarai-SemiBold.ttf
           weight: 600
-        - asset: assets/fonts/manrope/Manrope-Medium.ttf
+        - asset: assets/fonts/almarai/Almarai-Medium.ttf
           weight: 500
-        - asset: assets/fonts/manrope/Manrope-Regular.ttf
+        - asset: assets/fonts/almarai/Almarai-Regular.ttf
           weight: 400
-        - asset: assets/fonts/manrope/Manrope-Light.ttf
+        - asset: assets/fonts/almarai/Almarai-Light.ttf
           weight: 300
-        - asset: assets/fonts/manrope/Manrope-ExtraLight.ttf
+        - asset: assets/fonts/almarai/Almarai-ExtraLight.ttf
+          weight: 200
+ 
+    - family: Inter 
+      fonts: 
+        - asset: assets/fonts/inter/Inter-Black.ttf
+          weight: 900
+        - asset: assets/fonts/inter/Inter-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/inter/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/inter/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/inter/Inter-Light.ttf
+          weight: 300
+        - asset: assets/fonts/inter/Inter-ExtraLight.ttf
           weight: 200
 
-    - family: Tajawal
-      fonts:
-        - asset: assets/fonts/tajawal/Tajawal-Black.ttf
+
+    - family: Poppins 
+      fonts: 
+        - asset: assets/fonts/poppins/Poppins-Black.ttf
           weight: 900
-        - asset: assets/fonts/tajawal/Tajawal-ExtraBold.ttf
+        - asset: assets/fonts/poppins/Poppins-ExtraBold.ttf
           weight: 800
-        - asset: assets/fonts/tajawal/Tajawal-Bold.ttf
+        - asset: assets/fonts/poppins/Poppins-Bold.ttf
           weight: 700
-        - asset: assets/fonts/tajawal/Tajawal-Medium.ttf
+        - asset: assets/fonts/poppins/Poppins-Medium.ttf
           weight: 500
-        - asset: assets/fonts/tajawal/Tajawal-Regular.ttf
+        - asset: assets/fonts/poppins/Poppins-Regular.ttf
           weight: 400
-        - asset: assets/fonts/tajawal/Tajawal-Light.ttf
+        - asset: assets/fonts/poppins/Poppins-Light.ttf
           weight: 300
-        - asset: assets/fonts/tajawal/Tajawal-ExtraLight.ttf
+        - asset: assets/fonts/poppins/Poppins-ExtraLight.ttf
           weight: 200

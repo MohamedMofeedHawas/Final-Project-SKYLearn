@@ -9,13 +9,13 @@ import 'core/themes/theme_data/theme_data_light.dart';
 import 'core/router/app_router.dart';
 import 'core/router/routes.dart';
 
-class KApp extends StatelessWidget {
-  const KApp({super.key, required this.appRouter});
+class SkyLearn extends StatelessWidget {
+  const SkyLearn({super.key, required this.appRouter});
   final AppRouter appRouter;
   @override
   Widget build(final BuildContext context) {
     return ScreenUtilInit(
-      // designSize: const Size(w, h),
+       designSize: const Size(1440, 1024),
       minTextAdapt: true,
       splitScreenMode: true,
       builder: (final BuildContext context, final Widget? child) {
@@ -30,9 +30,9 @@ class KApp extends StatelessWidget {
                 supportedLocales: context.supportedLocales,
                 locale: context.locale,
                 debugShowCheckedModeBanner: false,
-                initialRoute: Routes.appScreen,
+                initialRoute: Routes.homeScreen,
                 onGenerateRoute: appRouter.generateRoute,
-                title: 'App Title',
+                title: 'SKYLearn',
                 theme: getLightTheme(context: context),
                 darkTheme: getDarkTheme(context: context),
                 themeMode: mode,

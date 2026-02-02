@@ -108,6 +108,6 @@ extension LocaleExt on BuildContext {
 extension AppFontsExtension on BuildContext {
   String get currentFont {
     // If Arabic, use Tajawal; otherwise, Manrope
-    return isArabic ? AppFontFamily.tajawal : AppFontFamily.manrope;
+    return isArabic ? AppFontFamily.inter : AppFontFamily.almarai;
   }
 }

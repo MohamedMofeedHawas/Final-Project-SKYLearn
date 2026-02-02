@@ -9,7 +9,7 @@ class ThemeCubit extends HydratedCubit<ThemeMode> {
   /// Update the theme mode (Light / Dark / System)
   void updateTheme(final ThemeMode mode) => emit(mode);
 
-  // HydratedBloc JSON Serialization
+  // HydratedBloc JSON Serialization 
   @override
   ThemeMode? fromJson(final Map<String, dynamic> json) {
     final mode = json[_themeKey] as String?;

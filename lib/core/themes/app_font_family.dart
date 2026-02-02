@@ -1,5 +1,6 @@
 class AppFontFamily {
   const AppFontFamily._();
-  static const String manrope = 'Manrope';
-  static const String tajawal = 'Tajawal';
+  static const String almarai = 'Almarai';
+  static const String inter = 'Inter';
+  static const String poppins = 'Poppins';
 }
